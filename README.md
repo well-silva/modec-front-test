@@ -33,14 +33,14 @@ Sistema completo de gestão de contratos desenvolvido com React 19, TypeScript e
 
 Antes de começar, certifique-se de ter instalado em sua máquina:
 
-- **Node.js** (versão 18.0.0 ou superior)
+- **Node.js** (versão lts ou 22.18)
 - **npm** (versão 8.0.0 ou superior) ou **yarn**
 
 ## 🚀 Instalação e Execução
 
 ### 1. Clone o repositório
 ```bash
-git clone [URL_DO_REPOSITORIO]
+git clone https://github.com/well-silva/modec-front-test.git
 cd modec-front-test
 ```
 
